@@ -53,6 +53,7 @@ body {
 
 .mypicture {
   box-shadow: 5px 5px 15px;
+  max-width: 600px;
 }
 .myname {
   position: absolute;
@@ -95,6 +96,13 @@ body {
 .projectdesc {
   flex-grow: 1;
   min-height: 136px;
+  position: relative;
+}
+
+.projectdesc > .links {
+  position: absolute;
+  bottom: 0px;
+  right: 2%;
 }
 
 .contactinfo {
@@ -141,6 +149,7 @@ body {
 
   .mypicture {
     box-shadow: 5px 5px 15px;
+    max-width: 300px;
   }
 
   .myname {
@@ -243,7 +252,8 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    max-width: 750px;
+    max-width: 599px;
+    overflow: hidden;
   }
 
   .intro {
@@ -254,34 +264,48 @@ body {
   }
 
   .picture {
-    float: left;
-    margin-left: 32px;
-    margin-right: 16px;
-    margin-bottom: 16px;
-    margin-top: 25px;
+    position: relative;
+    float: none;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    align-self: center;
+    justify-self: center;
   }
 
   .mypicture {
-    box-shadow: 5px 5px 15px;
+    box-shadow: none;
+    position: relative;
+    object-fit: contain;
+    max-width: calc(100vw - 160px);
+    min-width: 200px;
   }
 
   .myname {
+    white-space: normal;
+    font-size: 300%;
+    text-shadow: none;
     position: absolute;
-    top: 0px;
-    white-space: nowrap;
-    font-size: 64px;
-    transform: translate(130%);
-    color: black;
-    text-shadow: 2px 5px 10px white;
+    top: auto;
+    bottom: 0px;
+    right: 40%;
+    transform: translate(25%);
+    color: white;
   }
 
   .about {
     background-color: white;
+    min-width: 200px;
     min-height: 250px;
-    margin-right: 64px;
-    margin-left: 64px;
-    margin-top: 120px;
-    box-shadow: 5px 5px 15px;
+    margin-right: 75px;
+    margin-left: 75px;
+    margin-top: 0px;
+    box-shadow: none;
+  }
+
+  h1 {
+    justify-self: center;
   }
 
   .about > * {
@@ -301,14 +325,15 @@ body {
 
   .work > h2 {
     font-size: 48px;
-    margin-left: 16px;
+    justify-self: center;
     margin-bottom: -28px;
     margin-top: 16px;
   }
 
   .work > div {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
+    place-items: center;
   }
 
   .project {
@@ -318,6 +343,9 @@ body {
     display: flex;
     flex-direction: column;
     box-shadow: 3px 3px 10px;
+    max-width: calc(100vw - 150px);
+    width: 100%;
+    min-width: 200px;
   }
 
   .projectimg {
@@ -336,6 +364,7 @@ body {
     min-height: 500px;
     flex-grow: 1;
     display: flex;
+    flex-direction: column;
   }
 
   .contactinfo {
@@ -353,6 +382,6 @@ body {
   .contactimg {
     align-self: center;
     justify-self: center;
-    margin-right: 32px;
+    margin-right: 0px;
   }
 }

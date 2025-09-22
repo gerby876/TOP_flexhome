@@ -4,23 +4,31 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Homepage</title>
+
+            <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" /> 
+            <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+            <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+          
+          
   </head>
   <body>
     <div class="main">
       <div class="intro">
         <div class="picture">
-          <img
+          <picture>
+            <source media="(min-width: 600px)" srcset="./images/pexels-olly-840996.jpg">
+            <img
             class="mypicture"
-            src="./images/pexels-olly-840996.jpg"
-            srcset="./images/pexels-olly-840996.jpg 6100w, 
-            ./images/cropme.jpeg 3840w"
+            src="./images/cropped.jpg"
             sizes="(min-width: 1250px) 600px,
-            (max-width: 1249px) 300px,
-            (max-width: 599) 360px"
+            (min-width: 600px) 300px,
+            (min-width: 360px) calc(100vw - 80px)"
             alt="A picture"
-          />
-            <div class="myname">Milo Bean</div>
-          </img>
+            />
+              <div class="myname">Milo Bean</div>
+            </img>
+          </picture>
         </div>
         <div class="about">
           <h1>About me</h1>
@@ -37,36 +45,72 @@
       </div>
 
       <div class="work">
-        <!-- <h2>My Work</h2>
+        <h2>My Work</h2>
         <div>
         <div class="project">
-          <div class="projectimg"></div>
-          <div class="projectdesc"></div>
+          <div class="projectimg">Screenshot of Project</div>
+          <div class="projectdesc">This is a short description of what this project does.
+            <div class="links">
+            <i class="devicon-linkedin-plain"></i>
+            <i class="devicon-twitter-original"></i>
+            <i class="devicon-github-original"></i>
+            </div>
+          </div>
         </div>
         <div class="project">
-          <div class="projectimg"></div>
-          <div class="projectdesc"></div>
+          <div class="projectimg">Screenshot of Project</div>
+          <div class="projectdesc">This is a short description of what this project does.
+            <div class="links">
+            <i class="devicon-linkedin-plain"></i>
+            <i class="devicon-twitter-original"></i>
+            <i class="devicon-github-original"></i>
+            </div>
+          </div>
         </div>
         <div class="project">
-          <div class="projectimg"></div>
-          <div class="projectdesc"></div>
+          <div class="projectimg">Screenshot of Project</div>
+          <div class="projectdesc">This is a short description of what this project does.
+            <div class="links">
+            <i class="devicon-linkedin-plain"></i>
+            <i class="devicon-twitter-original"></i>
+            <i class="devicon-github-original"></i>
+            </div>
+          </div>
         </div>
         <div class="project">
-          <div class="projectimg"></div>
-          <div class="projectdesc"></div>
+          <div class="projectimg">Screenshot of Project</div>
+          <div class="projectdesc">This is a short description of what this project does.
+            <div class="links">
+            <i class="devicon-linkedin-plain"></i>
+            <i class="devicon-twitter-original"></i>
+            <i class="devicon-github-original"></i>
+            </div>
+          </div>
         </div>
         <div class="project">
-          <div class="projectimg"></div>
-          <div class="projectdesc"></div>
+          <div class="projectimg">Screenshot of Project</div>
+          <div class="projectdesc">This is a short description of what this project does.
+            <div class="links">
+            <i class="devicon-linkedin-plain"></i>
+            <i class="devicon-twitter-original"></i>
+            <i class="devicon-github-original"></i>
+            </div>
+          </div>
         </div>
         <div class="project">
-          <div class="projectimg"></div>
-          <div class="projectdesc"></div>
+          <div class="projectimg">Screenshot of Project</div>
+          <div class="projectdesc">This is a short description of what this project does.
+            <div class="links">
+            <i class="devicon-linkedin-plain"></i>
+            <i class="devicon-twitter-original"></i>
+            <i class="devicon-github-original"></i>
+            </div>
+          </div>
         </div>
-        </div> -->
+        </div>
       </div>
       <div class="contact">
-        <!-- <div class="contactinfo">
+        <div class="contactinfo">
           <h1>Contact me</h1>
           <div>
             Please get in touch if you think our work could be mutually
@@ -78,7 +122,11 @@
           </div>
           <div>555-555-5555</div>
           <div>i.am.not.real@gmail.com</div>
-          <div>img</div>
+          <div><div class="links">
+            <i class="devicon-linkedin-plain"></i>
+            <i class="devicon-twitter-original"></i>
+            <i class="devicon-github-original"></i>
+            </div></div>
         </div>
         <div class="contactimg">
           <img
@@ -87,7 +135,7 @@
             (max-width: 1249px) 300px"
             alt="A picture"
           />
-        </div> -->
+        </div>
       </div>
     </div>
   </body>
